@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script>
+        $(document).ready(function(){
+            $("#btn1").click(function(){
+                const var1 = localStorage.getItem("data");
+                const myobj = JSON.parse(var1);
+                $("#name").val(myobj.name);
+                                $("#email").val(myobj.email);
+                                                   $("#number").val(myobj.number);
+
+            });
+        });
+    </script>
+</head>
+<body>
+    <h1> Studen Display Form</h1>
+    <div id="div1">
+        <label for="name"> Enter Name</label>
+        <input type="text" id="name" name="name">
+        <label for="email"> Enter Email</label>
+                <input type="text" id="email" name="email">
+                <label for="number"> Enter number</label>
+                        <input type="text" id="number" name="number">
+
+                        <button id="btn1" type="button"> display </button>
+
+
+        </div>
+    
+    
+</body>
+</html>

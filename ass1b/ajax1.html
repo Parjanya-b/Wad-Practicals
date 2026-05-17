@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- JavaScript part start -->
+     <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script>
+
+    $(document).ready(function () {
+
+        $("#btn-2").click(function () {
+
+            const obj = {
+                name: $("#name").val(),
+                email: $("#email").val(),
+                mobile: $("#mobile").val()
+            };
+
+            const myjson = JSON.stringify(obj);
+
+            localStorage.setItem("data", myjson);
+
+            window.location.href = "ajax2.html";
+
+        });
+
+    });
+</script>
+</head>
+<body>
+
+    <!-- Page heading -->
+    <h1>JK - Student Details Form</h1>
+
+    <!-- Yeh form ka container hai -->
+    <div id="div1">
+
+        <!-- Name field -->
+        <label for="name">Enter name:</label><br>
+        <input type="text" id="name" name="name"><br><br>
+
+        <!-- Mobile number field -->
+        <label for="mobile">Enter mobile number:</label><br>
+        <input type="text" id="mobile" name="mobile"><br><br>
+
+        <!-- Email field -->
+        <label for="email">Enter email id:</label><br>
+        <input type="text" id="email" name="email"><br><br>
+
+        <!-- Button dabane pe data save hoga aur doosra page load hoga -->
+        <button id="btn-2">Submit</button>
+
+    </div><!--div1-->
+
+    
+</body>
+</html>
